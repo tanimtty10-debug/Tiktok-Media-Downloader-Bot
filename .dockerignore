@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv
+.git
+.gitignore
+__pycache__
+*.pyc
+*.log
+*.pid
+*.db
+*.db-wal
+*.db-shm
+tests
+.pytest_cache
+bot.pid

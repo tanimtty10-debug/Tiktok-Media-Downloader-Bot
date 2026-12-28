@@ -1,0 +1,11 @@
+.env
+*.log
+*.pid
+*.db
+*.db-wal
+*.db-shm
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+tiktok-bot-*/
